@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGod Studio | Websites que vendem para o seu negocio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+            scroll-behavior: smooth;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .glow {
+            text-shadow: 0 0 10px rgba(59, 130, 246, 0.7);
+        }
+        
+        .cursor-trail {
+            position: fixed;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: rgba(59, 130, 246, 0.5);
+            pointer-events: none;
+            transform: translate(-50%, -50%);
+            z-index: 9999;
+            mix-blend-mode: screen;
+        }
+        
+        .video-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: -1;
+        }
+        
+        .video-container video {
+            min-width: 100%;
+            min-height: 100%;
+            object-fit: cover;
+            opacity: 0.3;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(59, 130, 246, 0.2), 0 10px 10px -5px rgba(59, 130, 246, 0.1);
+        }
+        
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+        }
+        
+        .pricing-card:hover {
+            transform: scale(1.03);
+        }
+        
+        .popular-plan {
+            border: 2px solid #3b82f6;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .popular-plan::after {
+            content: "POPULAR";
+            position: absolute;
+            top: 10px;
+            right: -30px;
+            background: #3b82f6;
+            color: white;
+            padding: 2px 30px;
+            font-size: 12px;
+            transform: rotate(45deg);
+        }
+        
+        .form-input:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px #3b82f6;
+        }
+        
+        .nav-link:hover {
+            color: #3b82f6;
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="relative overflow-x-hidden">
+    <!-- Cursor Trail Effect -->
+    <div id="cursor-trail" class="cursor-trail"></div>
+    
+    <!-- Header & Hero Section -->
+    <header class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div class="video-container">
+            <video autoplay muted loop>
+                <source src="Videos/Video1.mp4" type="video/mp4">
+            </video>
+        </div>
+        
+        <div class="absolute inset-0 bg-gradient-to-b from-black/80 to-black/30 z-0"></div>
+        
+        <div class="container mx-auto px-6 z-10 text-center">
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold mb-6">
+                <span class="gradient-text glow">WebGod Studio</span><br>
+                <span class="text-xl md:text-3xl">Websites que <span class="gradient-text">vendem</span> para o seu negócio</span>
+            </h1>
+            <p class="text-lg md:text-xl max-w-3xl mx-auto mb-10">
+                Transformamos sua presença digital em uma máquina de vendas 24/7 com designs exclusivos e tecnologia de ponta.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-gradient-to-r from-blue-500 to-indigo-600 text-white px-8 py-4 rounded-full font-semibold hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 transform hover:scale-105">
+                    Quero meu site agora
+                </a>
+                <a href="#portfolio" class="border border-blue-500 text-blue-400 px-8 py-4 rounded-full font-semibold hover:bg-blue-500/10 transition-all duration-300">
+                    Ver portfólio
+                </a>
+            </div>
+            
+            <div class="absolute bottom-10 left-0 right-0 flex justify-center">
+                <a href="#services" class="text-blue-400 animate-bounce">
+                    <i class="fas fa-chevron-down text-3xl"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-gray-900/80 backdrop-blur-md shadow-lg">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold gradient-text">WebGod Studio</a>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#services" class="nav-link">Serviços</a>
+                    <a href="#portfolio" class="nav-link">Portfólio</a>
+                    <a href="#pricing" class="nav-link">Planos</a>
+                    <a href="#clients" class="nav-link">Clientes</a>
+                    <a href="#blog" class="nav-link">Blog</a>
+                    <a href="#contact" class="nav-link">Contato</a>
+                </div>
+                
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-blue-400 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 space-y-2">
+                <a href="#services" class="block nav-link py-2">Serviços</a>
+                <a href="#portfolio" class="block nav-link py-2">Portfólio</a>
+                <a href="#pricing" class="block nav-link py-2">Planos</a>
+                <a href="#clients" class="block nav-link py-2">Clientes</a>
+                <a href="#blog" class="block nav-link py-2">Blog</a>
+                <a href="#contact" class="block nav-link py-2">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    O que <span class="gradient-text">fazemos</span>
+                </h2>
+                <p class="max-w-2xl mx-auto text-gray-400">
+                    Soluções digitais completas para impulsionar seu negócio
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-gray-800 rounded-xl p-8 transition-all duration-300 hover:bg-gray-700/50">
+                    <div class="text-blue-400 mb-6 text-5xl floating">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Websites Institucionais</h3>
+                    <p class="text-gray-400">
+                        Desenvolvemos sites profissionais que representam sua marca e convertem visitantes em clientes.
+                    </p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card bg-gray-800 rounded-xl p-8 transition-all duration-300 hover:bg-gray-700/50">
+                    <div class="text-blue-400 mb-6 text-5xl floating">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Lojas Virtuais</h3>
+                    <p class="text-gray-400">
+                        E-commerces completos com integração de pagamentos, frete e gestão de produtos.
+                    </p>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card bg-gray-800 rounded-xl p-8 transition-all duration-300 hover:bg-gray-700/50">
+                    <div class="text-blue-400 mb-6 text-5xl floating">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Sites Responsivos</h3>
+                    <p class="text-gray-400">
+                        Websites que se adaptam perfeitamente a qualquer dispositivo, do desktop ao smartphone.
+                    </p>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card bg-gray-800 rounded-xl p-8 transition-all duration-300 hover:bg-gray-700/50">
+                    <div class="text-blue-400 mb-6 text-5xl floating">
+                        <i class="fas fa-search-dollar"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">SEO Otimizado</h3>
+                    <p class="text-gray-400">
+                        Seu site construído com as melhores práticas de SEO para aparecer no topo do Google.
+                    </p>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="service-card bg-gray-800 rounded-xl p-8 transition-all duration-300 hover:bg-gray-700/50">
+                    <div class="text-blue-400 mb-6 text-5xl floating">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Alta Performance</h3>
+                    <p class="text-gray-400">
+                        Sites ultrarrápidos que não deixam seu cliente esperando e reduzem a taxa de rejeição.
+                    </p>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="service-card bg-gray-800 rounded-xl p-8 transition-all duration-300 hover:bg-gray-700/50">
+                    <div class="text-blue-400 mb-6 text-5xl floating">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Suporte Contínuo</h3>
+                    <p class="text-gray-400">
+                        Manutenção e atualizações para manter seu site sempre seguro e funcionando perfeitamente.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-gray-900/50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    Nosso <span class="gradient-text">Portfólio</span>
+                </h2>
+                <p class="max-w-2xl mx-auto text-gray-400">
+                    Alguns dos projetos que criamos para nossos clientes
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item relative rounded-xl overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Restaurante" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 flex flex-col justify-end p-6 transition-opacity duration-300">
+                        <h3 class="text-xl font-bold text-white">Restaurante Bella Napoli</h3>
+                        <p class="text-gray-300">Cardápio digital com reservas online</p>
+                        <a href="#" class="mt-2 text-blue-400 hover:text-blue-300">Ver detalhes</a>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-item relative rounded-xl overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Loja de Roupas" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 flex flex-col justify-end p-6 transition-opacity duration-300">
+                        <h3 class="text-xl font-bold text-white">Moda Fashion Store</h3>
+                        <p class="text-gray-300">E-commerce completo com catálogo</p>
+                        <a href="#" class="mt-2 text-blue-400 hover:text-blue-300">Ver detalhes</a>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item relative rounded-xl overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Supermercado" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 flex flex-col justify-end p-6 transition-opacity duration-300">
+                        <h3 class="text-xl font-bold text-white">Supermercado Bom Preço</h3>
+                        <p class="text-gray-300">Site com pedidos online e delivery</p>
+                        <a href="#" class="mt-2 text-blue-400 hover:text-blue-300">Ver detalhes</a>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 4 -->
+                <div class="portfolio-item relative rounded-xl overflow-hidden group">
+                    <img src="Fotos/foto9.jpg" alt="Consultório" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 flex flex-col justify-end p-6 transition-opacity duration-300">
+                        <h3 class="text-xl font-bold text-white">Clínica Saúde Total</h3>
+                        <p class="text-gray-300">Agendamento online e telemedicina</p>
+                        <a href="#" class="mt-2 text-blue-400 hover:text-blue-300">Ver detalhes</a>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 5 -->
+                <div class="portfolio-item relative rounded-xl overflow-hidden group">
+                    <img src="Fotos/foto8.jpg" alt="Imobiliária" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 flex flex-col justify-end p-6 transition-opacity duration-300">
+                        <h3 class="text-xl font-bold text-white">Imobiliária Lar Doce Lar</h3>
+                        <p class="text-gray-300">Portal de imóveis com busca avançada</p>
+                        <a href="#" class="mt-2 text-blue-400 hover:text-blue-300">Ver detalhes</a>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 6 -->
+                <div class="portfolio-item relative rounded-xl overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" alt="Academia" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 flex flex-col justify-end p-6 transition-opacity duration-300">
+                        <h3 class="text-xl font-bold text-white">Academia Power Fit</h3>
+                        <p class="text-gray-300">Matrículas online e controle de alunos</p>
+                        <a href="#" class="mt-2 text-blue-400 hover:text-blue-300">Ver detalhes</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="inline-block border border-blue-500 text-blue-400 px-8 py-3 rounded-full font-semibold hover:bg-blue-500/10 transition-all duration-300">
+                    Ver mais projetos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section id="clients" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    Nossos <span class="gradient-text">Clientes</span>
+                </h2>
+                <p class="max-w-2xl mx-auto text-gray-400">
+                    Empresas que confiaram em nosso trabalho
+                </p>
+            </div>
+            
+            <!-- Client Logos -->
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 items-center justify-center">
+                <img src="Fotos/foto1.png" alt="Cliente 1" class="opacity-70 hover:opacity-100 transition-opacity duration-300">
+                <img src="Fotos/foto6.png" alt="Cliente 2" class="opacity-70 hover:opacity-100 transition-opacity duration-300">
+                <img src="Fotos/Logotipo Lacos Imobiliario (sem fundo).png" alt="Cliente 5" class="opacity-70 hover:opacity-100 transition-opacity duration-300">
+                <img src="Fotos/lacos microcredito (sem fundo).png" alt="Cliente 6" class="opacity-70 hover:opacity-100 transition-opacity duration-300">
+            </div>
+            
+            <!-- Testimonials -->
+            <div class="mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-800 rounded-xl p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-6">
+                        "O site que a WebGod Studio criou para nosso restaurante aumentou nossas reservas em 40% no primeiro mês. O atendimento foi excelente e o resultado superou nossas expectativas."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Cliente" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Carlos Mendes</h4>
+                            <p class="text-sm text-gray-400">Proprietário - Kapelka</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-800 rounded-xl p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-6">
+                        "Nossa loja virtual ficou incrível! As vendas online dobraram após o lançamento do novo site. A equipe da WebGod entendeu perfeitamente nossas necessidades e entregou um produto de alta qualidade."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Cliente" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Ana Lúcia</h4>
+                            <p class="text-sm text-gray-400">Diretora - Origame Design Store</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-800 rounded-xl p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-6">
+                        "Como um estudio, precisávamos de um site seguro e profissional. A WebGod Studio desenvolveu uma plataforma que atende todos os requisitos de privacidade e ainda é extremamente funcional."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="Fotos/foto7.jpg" alt="Cliente" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">UNKNOW</h4>
+                            <p class="text-sm text-gray-400">Propretario - WebGod Studio</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-gray-900/50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    Nossos <span class="gradient-text">Planos</span>
+                </h2>
+                <p class="max-w-2xl mx-auto text-gray-400">
+                    Soluções sob medida para cada tipo de negócio
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Basic Plan -->
+                <div class="pricing-card bg-gray-800 rounded-xl p-8 transition-all duration-300">
+                    <h3 class="text-xl font-bold mb-2">Básico</h3>
+                    <p class="text-gray-400 mb-6">Ideal para pequenos negócios</p>
+                    <div class="text-4xl font-bold mb-6 gradient-text">9.950MZN</div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>1 Página Principal</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>Até 5 Seções</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>Design Responsivo</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>Formulário de Contato</span>
+                        </li>
+                        <li class="flex items-center text-gray-500">
+                            <i class="fas fa-times text-red-500 mr-2"></i>
+                            <span>SEO Básico</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block text-center border border-blue-500 text-blue-400 px-6 py-3 rounded-full font-semibold hover:bg-blue-500/10 transition-all duration-300">
+                        Contratar
+                    </a>
+                </div>
+                
+                <!-- Popular Plan -->
+                <div class="pricing-card popular-plan bg-gray-800 rounded-xl p-8 transition-all duration-300">
+                    <h3 class="text-xl font-bold mb-2">Profissional</h3>
+                    <p class="text-gray-400 mb-6">Mais vendido - ideal para médias empresas</p>
+                    <div class="text-4xl font-bold mb-6 gradient-text">15.450MZN</div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>Até 5 Páginas</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>Seções Ilimitadas</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>Design Responsivo Premium</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>Formulários Avançados</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>SEO Completo</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>Integração com Redes Sociais</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block text-center bg-gradient-to-r from-blue-500 to-indigo-600 text-white px-6 py-3 rounded-full font-semibold hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300">
+                        Contratar
+                    </a>
+                </div>
+                
+                <!-- Ecommerce Plan -->
+                <div class="pricing-card bg-gray-800 rounded-xl p-8 transition-all duration-300">
+                    <h3 class="text-xl font-bold mb-2">E-commerce</h3>
+                    <p class="text-gray-400 mb-6">Para lojas virtuais completas</p>
+                    <div class="text-4xl font-bold mb-6 gradient-text">23.250MZN</div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>Loja Virtual Completa</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>Até 50 Produtos</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>Gateway de Pagamento</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>Carrinho de Compras</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>Painel Administrativo</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>SEO Avançado</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block text-center border border-blue-500 text-blue-400 px-6 py-3 rounded-full font-semibold hover:bg-blue-500/10 transition-all duration-300">
+                        Contratar
+                    </a>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <p class="text-gray-400 mb-4">Precisa de algo personalizado?</p>
+                <a href="#contact" class="inline-block text-blue-400 hover:text-blue-300 font-semibold">
+                    Fale conosco para um orçamento sob medida <i class="fas fa-arrow-right ml-1"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Whom Section -->
+    <section class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    Para <span class="gradient-text">quem é</span> nosso serviço?
+                </h2>
+                <p class="max-w-2xl mx-auto text-gray-400">
+                    Soluções especializadas para diferentes tipos de negócios
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Restaurant -->
+                <div class="bg-gray-800 rounded-xl p-6 hover:bg-gray-700/50 transition-all duration-300">
+                    <div class="text-blue-400 mb-4 text-4xl">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Restaurantes</h3>
+                    <p class="text-gray-400">
+                        Cardápios digitais, reservas online, delivery integrado e muito mais para seu estabelecimento gastronômico.
+                    </p>
+                    <a href="#" class="mt-4 inline-block text-blue-400 hover:text-blue-300 text-sm font-semibold">
+                        Saiba mais <i class="fas fa-arrow-right ml-1"></i>
+                    </a>
+                </div>
+                
+                <!-- Retail -->
+                <div class="bg-gray-800 rounded-xl p-6 hover:bg-gray-700/50 transition-all duration-300">
+                    <div class="text-blue-400 mb-4 text-4xl">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Lojas de Roupas</h3>
+                    <p class="text-gray-400">
+                        E-commerces completos com vitrine de produtos, filtros avançados e integração com redes sociais.
+                    </p>
+                    <a href="#" class="mt-4 inline-block text-blue-400 hover:text-blue-300 text-sm font-semibold">
+                        Saiba mais <i class="fas fa-arrow-right ml-1"></i>
+                    </a>
+                </div>
+                
+                <!-- Market -->
+                <div class="bg-gray-800 rounded-xl p-6 hover:bg-gray-700/50 transition-all duration-300">
+                    <div class="text-blue-400 mb-4 text-4xl">
+                        <i class="fas fa-shopping-basket"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Mercados</h3>
+                    <p class="text-gray-400">
+                        Sistemas de pedidos online, delivery agendado, promoções destacadas e fidelidade digital.
+                    </p>
+                    <a href="#" class="mt-4 inline-block text-blue-400 hover:text-blue-300 text-sm font-semibold">
+                        Saiba mais <i class="fas fa-arrow-right ml-1"></i>
+                    </a>
+                </div>
+                
+                <!-- Services -->
+                <div class="bg-gray-800 rounded-xl p-6 hover:bg-gray-700/50 transition-all duration-300">
+                    <div class="text-blue-400 mb-4 text-4xl">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Prestadores de Serviço</h3>
+                    <p class="text-gray-400">
+                        Agendamento online, portfólio de trabalhos, orçamento digital e área do cliente.
+                    </p>
+                    <a href="#" class="mt-4 inline-block text-blue-400 hover:text-blue-300 text-sm font-semibold">
+                        Saiba mais <i class="fas fa-arrow-right ml-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-20 bg-gray-900/50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    Nosso <span class="gradient-text">Blog</span>
+                </h2>
+                <p class="max-w-2xl mx-auto text-gray-400">
+                    Dicas e insights para melhorar sua presença digital
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Blog Post 1 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-blue-500/10">
+                    <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1528&q=80" alt="Blog Post" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-400 mb-3">
+                            <span>15 Jun 2023</span>
+                            <span class="mx-2">•</span>
+                            <span>5 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">10 Erros que Destroem a Conversão do Seu E-commerce</h3>
+                        <p class="text-gray-400 mb-4">
+                            Descubra os principais erros que podem estar prejudicando suas vendas online e como corrigi-los.
+                        </p>
+                        <a href="#" class="text-blue-400 hover:text-blue-300 font-semibold">
+                            Ler mais <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 2 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-blue-500/10">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Blog Post" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-400 mb-3">
+                            <span>2 Jul 2023</span>
+                            <span class="mx-2">•</span>
+                            <span>7 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">SEO Local: Como Aparecer no Topo do Google para Sua Região</h3>
+                        <p class="text-gray-400 mb-4">
+                            Estratégias comprovadas para melhorar seu posicionamento nos resultados de busca local.
+                        </p>
+                        <a href="#" class="text-blue-400 hover:text-blue-300 font-semibold">
+                            Ler mais <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 3 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-blue-500/10">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Blog Post" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-400 mb-3">
+                            <span>20 Jul 2023</span>
+                            <span class="mx-2">•</span>
+                            <span>4 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Design que Converte: Elementos que Aumentam as Vendas</h3>
+                        <p class="text-gray-400 mb-4">
+                            Conheça os princípios de design que influenciam diretamente na decisão de compra dos seus clientes.
+                        </p>
+                        <a href="#" class="text-blue-400 hover:text-blue-300 font-semibold">
+                            Ler mais <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="inline-block border border-blue-500 text-blue-400 px-8 py-3 rounded-full font-semibold hover:bg-blue-500/10 transition-all duration-300">
+                    Ver todos os artigos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                        Pronto para <span class="gradient-text">transformar</span> seu negócio?
+                    </h2>
+                    <p class="text-lg text-gray-400 mb-8">
+                        Entre em contato conosco e vamos conversar sobre como podemos criar a solução perfeita para suas necessidades digitais.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="text-blue-400 mr-4 mt-1">
+                                <i class="fas fa-envelope text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Email</h4>
+                                <a href="mailto:webgod.studio@gmail.com" class="text-gray-400 hover:text-blue-400">webgod.studio@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="text-blue-400 mr-4 mt-1">
+                                <i class="fas fa-phone-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Telefone</h4>
+                                <a href="tel:+258847086794" class="text-gray-400 hover:text-blue-400">(258) 84 708-6794</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="text-blue-400 mr-4 mt-1">
+                                <i class="fab fa-whatsapp text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">WhatsApp</h4>
+                                <a href="https://wa.me/+258847086794" target="_blank" class="text-gray-400 hover:text-blue-400">(258) 84 708-6794</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="text-blue-400 mr-4 mt-1">
+                                <i class="fas fa-map-marker-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Endereço</h4>
+                                <p class="text-gray-400">Rua do Bagamoyo, Bairo Central c, 11001 - Maputo</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10">
+                        <h4 class="font-bold mb-4">Siga-nos</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-blue-400 text-xl">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-blue-400 text-xl">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-800 rounded-xl p-8">
+                    <h3 class="text-2xl font-bold mb-6">Envie sua mensagem</h3>
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-gray-400 mb-2">Seu nome</label>
+                            <input type="text" id="name" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 form-input focus:border-blue-500" required>
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-gray-400 mb-2">Seu email</label>
+                            <input type="email" id="email" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 form-input focus:border-blue-500" required>
+                        </div>
+                        
+                        <div>
+                            <label for="phone" class="block text-gray-400 mb-2">Seu telefone</label>
+                            <input type="tel" id="phone" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 form-input focus:border-blue-500" required>
+                        </div>
+                        
+                        <div>
+                            <label for="business" class="block text-gray-400 mb-2">Tipo de negócio</label>
+                            <select id="business" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 form-input focus:border-blue-500">
+                                <option value="">Selecione...</option>
+                                <option value="restaurant">Restaurante/Café</option>
+                                <option value="retail">Loja de Roupas/Acessórios</option>
+                                <option value="market">Mercado/Padaria</option>
+                                <option value="service">Prestador de Serviço</option>
+                                <option value="other">Outro</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-gray-400 mb-2">Sua mensagem</label>
+                            <textarea id="message" rows="4" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 form-input focus:border-blue-500"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-gradient-to-r from-blue-500 to-indigo-600 text-white px-6 py-4 rounded-lg font-semibold hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300">
+                            Enviar mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-gray-900/50">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    Perguntas <span class="gradient-text">Frequentes</span>
+                </h2>
+                <p class="max-w-2xl mx-auto text-gray-400">
+                    Tire suas dúvidas sobre nossos serviços e processos
+                </p>
+            </div>
+            
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-6 text-left">
+                        <h3 class="font-bold">Quanto tempo leva para desenvolver um site?</h3>
+                        <i class="fas fa-chevron-down text-blue-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-400">
+                            O tempo de desenvolvimento varia conforme a complexidade do projeto. Sites institucionais simples podem ficar prontos em 2-3 semanas, enquanto e-commerces mais complexos podem levar de 4-8 semanas. Após a aprovação do design, mantemos você informado sobre cada etapa do processo.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 2 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-6 text-left">
+                        <h3 class="font-bold">Posso atualizar o conteúdo do meu site depois?</h3>
+                        <i class="fas fa-chevron-down text-blue-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-400">
+                            Sim! Todos os nossos sites incluem um painel administrativo intuitivo onde você pode atualizar textos, imagens, produtos e muito mais. Também oferecemos treinamento gratuito para que você possa gerenciar seu site com autonomia.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 3 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-6 text-left">
+                        <h3 class="font-bold">Vocês fazem hospedagem e domínio também?</h3>
+                        <i class="fas fa-chevron-down text-blue-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-400">
+                            Oferecemos um serviço completo que inclui registro de domínio, hospedagem premium, certificado SSL e e-mails profissionais. Tudo isso com suporte técnico especializado e garantia de uptime de 99,9%. Você recebe um painel único para gerenciar todos esses serviços.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-6 text-left">
+                        <h3 class="font-bold">Como funciona o processo de pagamento?</h3>
+                        <i class="fas fa-chevron-down text-blue-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-400">
+                            Trabalhamos com pagamento parcelado em até 12x no cartão ou à vista com desconto via PIX ou transferência bancária. O projeto é dividido em etapas, com pagamentos fracionados conforme o avanço do trabalho. Não cobramos taxas extras por parcelamento.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 5 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-6 text-left">
+                        <h3 class="font-bold">Meu site vai aparecer no Google?</h3>
+                        <i class="fas fa-chevron-down text-blue-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-400">
+                            Todos os nossos sites são desenvolvidos com as melhores práticas de SEO desde o início. Isso inclui estrutura técnica otimizada, velocidade de carregamento, mobile-first design e metadados estratégicos. Além disso, oferecemos serviços adicionais de SEO para melhorar ainda mais seu posicionamento.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <p class="text-gray-400 mb-4">Não encontrou sua dúvida?</p>
+                <a href="#contact" class="inline-block text-blue-400 hover:text-blue-300 font-semibold">
+                    Fale conosco <i class="fas fa-arrow-right ml-1"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-blue-900/50 to-indigo-900/50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                Pronto para <span class="gradient-text">elevar</span> seu negócio digital?
+            </h2>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto mb-10">
+                Transforme sua presença online em uma máquina de vendas 24 horas por dia, 7 dias por semana.
+            </p>
+            <a href="#contact" class="inline-block bg-white text-blue-900 px-8 py-4 rounded-full font-bold hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 shadow-lg">
+                Comece agora mesmo
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold gradient-text mb-4">WebGod Studio</h3>
+                    <p class="text-gray-400">
+                        Criamos websites que vendem para seu negócio. Soluções digitais sob medida para impulsionar seus resultados.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="text-gray-400 hover:text-blue-400">Serviços</a></li>
+                        <li><a href="#portfolio" class="text-gray-400 hover:text-blue-400">Portfólio</a></li>
+                        <li><a href="#pricing" class="text-gray-400 hover:text-blue-400">Planos</a></li>
+                        <li><a href="#blog" class="text-gray-400 hover:text-blue-400">Blog</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-blue-400">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Serviços</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-blue-400">Websites Institucionais</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-blue-400">Lojas Virtuais</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-blue-400">Sites Responsivos</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-blue-400">SEO Otimizado</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-blue-400">Manutenção</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Contato</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-blue-400 mr-2"></i>
+                            <a href="mailto:contato@webgodstudio.com" class="text-gray-400 hover:text-blue-400">contato@webgodstudio.com</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt text-blue-400 mr-2"></i>
+                            <a href="tel:+258847086794" class="text-gray-400 hover:text-blue-400">(258) 84 708-6794</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fab fa-whatsapp text-blue-400 mr-2"></i>
+                            <a href="https://wa.me/+258847086794" target="_blank" class="text-gray-400 hover:text-blue-400">WhatsApp</a>
+                        </li>
+                    </ul>
+                    
+                    <div class="mt-4">
+                        <h4 class="font-bold mb-2">Redes Sociais</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-blue-400">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-blue-400">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm mb-4 md:mb-0">
+                    &copy; 2025 WebGod Studio. Todos os direitos reservados.
+                </p>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-500 hover:text-blue-400 text-sm">Termos de Serviço</a>
+                    <a href="#" class="text-gray-500 hover:text-blue-400 text-sm">Política de Privacidade</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/+258847086794" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-lg hover:bg-green-600 transition-all duration-300 z-50">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // FAQ Toggle
+        const faqToggles = document.querySelectorAll('.faq-toggle');
+        
+        faqToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const content = toggle.nextElementSibling;
+                const icon = toggle.querySelector('i');
+                
+                content.classList.toggle('hidden');
+                icon.classList.toggle('fa-chevron-down');
+                icon.classList.toggle('fa-chevron-up');
+            });
+        });
+        
+        // Cursor Trail Effect
+        const cursorTrail = document.getElementById('cursor-trail');
+        let mouseX = 0, mouseY = 0;
+        let trailX = 0, trailY = 0;
+        const speed = 0.2;
+        
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+        });
+        
+        const animateCursor = () => {
+            const dx = mouseX - trailX;
+            const dy = mouseY - trailY;
+            
+            trailX += dx * speed;
+            trailY += dy * speed;
+            
+            cursorTrail.style.left = trailX + 'px';
+            cursorTrail.style.top = trailY + 'px';
+            
+            requestAnimationFrame(animateCursor);
+        };
+        
+        animateCursor();
+        
+        // Scroll Reveal Animation
+        ScrollReveal().reveal('.service-card, .portfolio-item, .pricing-card', {
+            delay: 200,
+            distance: '20px',
+            origin: 'bottom',
+            interval: 100,
+            easing: 'cubic-bezier(0.5, 0, 0, 1)',
+            reset: true
+        });
+        
+        ScrollReveal().reveal('h2, h3, p', {
+            delay: 100,
+            distance: '10px',
+            origin: 'bottom',
+            easing: 'ease-in-out',
+            reset: true
+        });
+        
+        // Form Submission
+        const contactForm = document.getElementById('contact-form');
+        
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const business = document.getElementById('business').value;
+            const message = document.getElementById('message').value;
+            
+            // Here you would typically send this data to your server
+            // For demo purposes, we'll just show an alert
+            alert(`Obrigado, ${name}! Sua mensagem foi enviada com sucesso. Entraremos em contato em breve.`);
+            
+            // Reset form
+            contactForm.reset();
+        });
+        
+        // Smooth Scrolling for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
